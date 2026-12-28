@@ -1,0 +1,12 @@
+processor = input("Enter processor name: ")
+ram_size = input("Enter RAM size: ")
+storage_capacity = input("Enter storage capacity: ")
+operating_system = input("Enter operating system: ")
+manufacturer = input("Enter manufacturer: ")
+
+print("\nComputer Specification Report")
+print("Manufacturer:", manufacturer)
+print("Processor:", processor)
+print("RAM:", ram_size)
+print("Storage:", storage_capacity)
+print("Operating System:", operating_system)

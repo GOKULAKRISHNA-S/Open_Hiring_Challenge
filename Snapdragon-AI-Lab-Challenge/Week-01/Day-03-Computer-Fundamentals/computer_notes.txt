@@ -1,0 +1,5 @@
+Day 3 - Computer Fundamentals Notes
+CPU: Executes instructions and performs calculations.
+RAM: Temporary fast memory cleared when power turns off.
+SSD: Fast permanent storage with no moving parts.
+OS: Manages hardware, memory, files, and running programs.

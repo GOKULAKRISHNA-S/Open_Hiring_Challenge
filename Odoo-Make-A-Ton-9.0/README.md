@@ -1,83 +1,136 @@
-# Odoo Make-A-Ton 9.0 — Week 1 Workspace
+# Odoo Hiring Hackathons – Make-A-Ton 9.0
 
-**Challenge:** Challenge 66 — Odoo Hiring Hackathons / Make-A-Ton 9.0  
-**Organizer:** Odoo  
-**Domain:** Domain 2 – Software Development & Cloud Technologies  
-**Duration:** Week 1 (Days 1–5)  
-**Mandatory Weekly Task:** Create a GitHub repository and record baseline results *(local workspace prepared; GitHub init/push pending manual upload)*.
+**Challenge 66 | Domain 2 – Software Development & Cloud Technologies**
+
+<p align="center">
+  <strong>Organized by Odoo</strong><br>
+  Bannari Amman Institute of Technology
+</p>
 
 ---
 
-## Week 1 Structure
+## About
+
+This repository documents my learning journey, technical preparation, programming practice, and project development activities as part of the **Odoo Hiring Hackathons – Make-A-Ton 9.0**, organized by Odoo.
+
+Registered under **Domain 2 – Software Development & Cloud Technologies**, this challenge focuses on strengthening software development fundamentals, building practical programming skills, exploring development tools, and applying technical knowledge to real-world problems.
+
+This repository serves as a centralized record of my daily activities, coding exercises, technical experiments, learning outcomes, and supporting evidence throughout the challenge.
+
+## Challenge Information
+
+| Field | Details |
+| Challenge | Odoo Hiring Hackathons / Make-A-Ton 9.0 |
+| Challenge Number | 66 |
+| Organizer | Odoo |
+| Domain | Domain 2 – Software Development & Cloud Technologies |
+| Institution | Bannari Amman Institute of Technology |
+| Department | Computer Science and Engineering |
+| Participant | Gokula Krishna S |
+
+## Objectives
+
+- Strengthen programming and problem-solving abilities.
+- Develop a strong foundation in software development.
+- Practise writing clean, readable, and maintainable code.
+- Explore modern development tools and technologies.
+- Understand version control using Git and GitHub.
+- Build practical solutions through hands-on exercises and projects.
+- Improve debugging, testing, and analytical thinking.
+- Maintain structured technical documentation.
+
+## Technical Skills & Technologies
+
+| Category | Technologies |
+| Programming Languages | Python, Java, C++, JavaScript |
+| Development Tools | VS Code, Antigravity IDE |
+| Version Control | Git, GitHub |
+| Operating Environment | Windows, PowerShell |
+| Documentation | Markdown |
+| Software Development | Programming, Debugging, Testing, Problem-Solving |
+
+*Technologies will be documented as they are actually used throughout the challenge.*
+
+## Repository Structure
 
 ```text
 Odoo-Make-A-Ton-9.0/
+│
 ├── README.md
-├── Day-01-Baseline-Assessment/
-│   ├── programming_assessment.py
-│   ├── logic_assessment.py
-│   └── assessment_results.md
-├── Day-02-Environment-Setup/
-│   ├── setup_verification.md
-│   └── environment_details.md
-├── Day-03-Programming-Fundamentals/
-│   ├── variables_datatypes.py
-│   ├── input_output.py
-│   └── learning_notes.md
-├── Day-04-Conditionals-Loops/
-│   ├── exercise_01.py
-│   ├── exercise_02.py
-│   ├── exercise_03.py
-│   ├── exercise_04.py
-│   ├── exercise_05.py
-│   └── reflection.md
-└── Day-05-GitHub-Baseline-Report/
-    ├── baseline_results.md
-    ├── learning_report.md
-    └── evidence/
-        └── README.md
+│
+├── Week-01/
+│   │
+│   ├── Day-01-Baseline-Assessment/
+│   │   ├── programming_assessment.py
+│   │   ├── logic_assessment.py
+│   │   └── assessment_results.md
+│   │
+│   ├── Day-02-Environment-Setup/
+│   │   ├── setup_verification.md
+│   │   └── environment_details.md
+│   │
+│   ├── Day-03-Programming-Fundamentals/
+│   │   ├── variables_datatypes.py
+│   │   ├── input_output.py
+│   │   └── learning_notes.md
+│   │
+│   ├── Day-04-Conditionals-Loops/
+│   │   ├── exercise_01.py
+│   │   ├── exercise_02.py
+│   │   ├── exercise_03.py
+│   │   ├── exercise_04.py
+│   │   ├── exercise_05.py
+│   │   └── reflection.md
+│   │
+│   └── Day-05-GitHub-Baseline-Report/
+│       ├── baseline_results.md
+│       ├── learning_report.md
+│       └── evidence/
+│           └── README.md
+│
+├── Week-02/
+│   └── [Upcoming Activities]
+│
+├── Week-03/
+│   └── [Upcoming Activities]
+│
+└── Projects/
+    └── [Future Project Implementations]
 ```
 
----
+## Learning & Development Approach
 
-## Daily Progress Summary
+My approach throughout this challenge focuses on:
 
-| Day | Focus Area | Key Deliverables | Status |
-| :--- | :--- | :--- | :--- |
-| Day 01 | Baseline Assessment | `programming_assessment.py`, `logic_assessment.py`, `assessment_results.md` | ✅ Scripts verified |
-| Day 02 | Environment Setup | `setup_verification.md`, `environment_details.md` | ✅ Verified locally |
-| Day 03 | Programming Fundamentals | `variables_datatypes.py`, `input_output.py`, `learning_notes.md` | ✅ Scripts verified |
-| Day 04 | Conditionals & Loops | `exercise_01.py`–`exercise_05.py`, `reflection.md` | ✅ 20/20 test cases passed |
-| Day 05 | GitHub & Baseline Report | `baseline_results.md`, `learning_report.md`, `evidence/README.md` | ⏳ Ready for screenshots & GitHub push |
+1. **Learn:** Understand the underlying concepts and technologies.
+2. **Practise:** Apply concepts through programming exercises.
+3. **Implement:** Develop practical solutions.
+4. **Test:** Validate functionality and handle edge cases.
+5. **Document:** Maintain clear records of technical learning.
+6. **Improve:** Refine code quality and problem-solving skills.
 
----
+## Documentation & Evidence
 
-## Verified Environment
+This repository maintains relevant technical documentation and supporting evidence, including:
 
-- **OS:** Microsoft Windows 11 Home Single Language (`10.0.26300`)
-- **Python:** `3.14.7` (`C:\Python314\python.exe`)
-- **pip:** `26.2.1`
-- **Git:** `2.51.0.windows.1`
-- **VS Code:** `1.151.1` (x64)
-- **PowerShell:** `5.1.26100.10248`
+- Programming exercises and solutions.
+- Environment setup and verification.
+- Technical notes and learning records.
+- Project implementations.
+- Testing and execution results.
+- Weekly progress reports and screenshots.
 
----
+## Continuous Progress
 
-## Quick Run Commands (PowerShell)
+This repository will be continuously updated throughout the Odoo Hiring Hackathons / Make-A-Ton 9.0.
 
-```powershell
-python .\Day-01-Baseline-Assessment\programming_assessment.py
-python .\Day-01-Baseline-Assessment\logic_assessment.py
-python .\Day-03-Programming-Fundamentals\variables_datatypes.py
-python .\Day-03-Programming-Fundamentals\input_output.py
-python .\Day-04-Conditionals-Loops\exercise_01.py
-```
+Each week will have its own dedicated folder containing daily activities, programming exercises, documentation, and supporting evidence.
 
 ---
 
-## GitHub Upload Note
+**Participant:** Gokula Krishna S  
+**Institution:** Bannari Amman Institute of Technology  
+**Challenge:** Odoo Hiring Hackathons – Make-A-Ton 9.0  
+**Domain:** Software Development & Cloud Technologies
 
-This folder is prepared locally without initializing Git (`git init` was **not** run). To publish later:
-1. Create a new repository on GitHub.
-2. Run `git init`, `git add .`, `git commit -m "Complete Week 1 workspace"`, add your remote, and push.
-3. Capture and place Odoo terminal screenshots in `Day-05-GitHub-Baseline-Report/evidence/`.
+*Learning. Building. Testing. Improving.*
